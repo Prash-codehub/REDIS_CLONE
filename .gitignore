@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Data files (generated at runtime)
+data/appendonly.aof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
